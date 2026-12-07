@@ -2,8 +2,8 @@
 Contributors: wpclientreports, causelabs, mikegillihan
 Tags: reports, client reports, maintenance reports, analytics, client dashboard
 Requires at least: 5.3.0
-Tested up to: 7.0
-Stable tag: 1.0.25
+Tested up to: 7.2
+Stable tag: 1.0.26
 Requires PHP: 5.6.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -78,6 +78,10 @@ WordPress, by default, does not track when updates have happened. WP Client Repo
 4. Manage email settings and which sections are enabled
 
 == Changelog ==
+
+= 1.0.26 =
+* Fix a potential fatal error from an undefined settings section callback
+* Update "Tested up to" to WordPress 7.2
 
 = 1.0.25 =
 * Fix PHP 8 fatal error when invalid date parameters are passed to the reports date range

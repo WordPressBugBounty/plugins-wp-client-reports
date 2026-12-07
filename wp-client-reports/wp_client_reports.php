@@ -3,7 +3,7 @@
 Plugin Name: WP Client Reports
 Plugin URI: https://wpclientreports.com/
 Description: Display update statistics directly in the WordPress admin or send reports via email.
-Version: 1.0.25
+Version: 1.0.26
 Author: WP Client Reports
 Author URI: https://wpclientreports.com/
 Text Domain: wp-client-reports
@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'WP_CLIENT_REPORTS_VERSION', '1.0.25' );
+define( 'WP_CLIENT_REPORTS_VERSION', '1.0.26' );
 
 add_action( 'admin_enqueue_scripts', 'wp_client_reports_scripts' );
 /**
@@ -1514,6 +1514,13 @@ function wp_client_reports_email_footer_render() {
  * Settings section help
  */
 function wp_client_reports_email_section_callback() {
+	//Print nothing
+}
+
+/**
+ * Settings section help (shared by core and Pro settings sections)
+ */
+function wp_client_reports_settings_section_callback() {
 	//Print nothing
 }
 
